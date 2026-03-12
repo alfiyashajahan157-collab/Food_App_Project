@@ -1,50 +1,84 @@
-# Welcome to your Expo app 👋
+# Food App Project
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A mobile application built with React Native and Expo for discovering, searching, and exploring recipes with AI-powered features.
 
-## Get started
+## About This Project
 
-1. Install dependencies
+This is my personal Food App Project - a feature-rich mobile application designed to help users explore recipes, discover new foods, and get AI-powered recipe recommendations.
 
+## Features
+
+- User authentication and account management
+- Browse and search recipes from multiple sources
+- Food detection using camera
+- AI-powered recipe recommendations powered by Gemini
+- Recipe details with instructions and ingredients
+- Support for multiple countries and food preferences
+- Dark mode support
+
+## Technology Stack
+
+- **Frontend**: React Native with Expo
+- **Routing**: Expo Router (file-based routing)
+- **Backend Services**: Firebase, Gemini AI, MealDB, Spoonacular API
+- **Language**: JavaScript/JSX with TypeScript support
+- **Styling**: Theme-based styling system
+
+## Getting Started
+
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+- Expo CLI
+
+### Installation
+
+1. Clone the repository
+   ```bash
+   git clone https://github.com/alfiyashajahan157-collab/Food_App_Project.git
+   cd Food_App_Project
+   ```
+
+2. Install dependencies
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. Start the development server
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. Run on your device or emulator:
+   - Press `i` for iOS simulator
+   - Press `a` for Android emulator
+   - Scan QR code with Expo Go app on your phone
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+app/                 - Main application screens and navigation
+components/          - Reusable React components
+context/            - React Context for state management
+services/           - API integrations (Firebase, Gemini, MealDB, Spoonacular)
+hooks/              - Custom React hooks
+data/               - Static data files
+constants/          - Theme and configuration constants
+assets/             - Images and media files
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Configuration
 
-## Learn more
+Update your API keys and Firebase configuration in the respective service files:
+- `services/firebase.js` - Firebase configuration
+- `services/gemini.js` - Gemini AI API
+- `services/mealdb.js` - MealDB API
+- `services/spoonacular.js` - Spoonacular API
 
-To learn more about developing your project with Expo, look at the following resources:
+## License
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+This project is my personal work.
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+**Created and maintained by**: Alfiya Shajahan
